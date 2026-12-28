@@ -2,7 +2,13 @@
 
 Downloads of **ezIMS**, standalone software for GC-IMS and GC-IMS-MS analysis.
 
-**➜ [Latest release](https://github.com/Invari8/ezIMS_release/releases/latest)**
+> [!WARNING]
+> **Beta release candidate — not for production or commercial use.**
+> The current release (ezIMS 1.0.1, release candidate 1) is a **beta release candidate** for evaluation and testing only.
+> It must **not** be used in production environments or for commercial purposes. Results may be incomplete or change in later versions.
+> Use it at your own risk; no warranty and no support commitment apply to beta builds.
+
+**➜ [All releases](https://github.com/Invari8/ezIMS_release/releases)** (beta release candidates are marked *Pre-release*)
 
 On a release page, download the file under **Assets**.
 The entries *Source code (zip)* and *Source code (tar.gz)* are added by GitHub automatically and only contain this README — you don't need them.
