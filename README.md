@@ -13,6 +13,10 @@ Downloads of **ezIMS**, standalone software for GC-IMS and GC-IMS-MS analysis.
 On a release page, download the file under **Assets**.
 The entries *Source code (zip)* and *Source code (tar.gz)* are added by GitHub automatically and only contain this README — you don't need them.
 
+## Licence key required
+
+ezIMS does not run without a licence key. **To take part in the beta, request a key by e-mail to [support@invari8.com](mailto:support@invari8.com)** — please include your name, organisation and the edition you want to test (Essential, Professional or Enterprise). You will receive a trial key by e-mail.
+
 Activate ezIMS with your licence key after installation. Academic, non-commercial research: Community Edition.
 Product information and editions: <https://invari8.com/ezims>
 
